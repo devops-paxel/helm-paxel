@@ -27,17 +27,21 @@ spec:
             command:
               {{- toYaml .command | nindent 14 }}
             {{- end }}
-            {{- with .resources }}
+            {{- if .env }}
+            env:
+              {{- toYaml .env | nindent 14 }}
+            {{- end }}
+            {{- if .resources }}
             resources:
-              {{- toYaml . | nindent 14 }}
+              {{- toYaml .resources | nindent 14 }}
             {{- end }}
             {{- if .args }}
             args:
               {{- toYaml .args | nindent 14 }}
             {{- end }}
-            {{- with .volumeMounts }}
+            {{- if .volumeMounts }}
             volumeMounts:
-              {{- toYaml . | nindent 14 }}
+              {{- toYaml .volumeMounts | nindent 14 }}
             {{- end }}
           restartPolicy: OnFailure
           {{- if $.Values.cronJob.volumes.enabled }}

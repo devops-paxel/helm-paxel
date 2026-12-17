@@ -21,6 +21,7 @@ fullnameOverride: ""
 deployment:
   enabled: true
   replicaCount: 1
+  enableServiceLinks: false
 
   # This is for setting Kubernetes Annotations to a deployment.
   # Annotations:

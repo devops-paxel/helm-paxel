@@ -3,12 +3,12 @@ entries:
   paxel:
   - apiVersion: v2
     appVersion: 0.0.1
-    created: "2026-12-11T07:44:17.508899+07:00"
+    created: "2026-12-17T15:21:07.056744+07:00"
     description: A Helm chart for Kubernetes
-    digest: 9d433699721b20e1b261d72d6843cf41dd22634d4f1e811321bdc457a4d36eb5
+    digest: 117d3ae4750fe21347a22adab27f81df232c0585d7db6140e01aae2fa04f1256
     name: paxel
     type: application
     urls:
     - paxel-0.0.1.tgz
     version: 0.0.1
-generated: "2026-12-11T07:44:17.508021+07:00"
+generated: "2026-12-17T15:21:07.055769+07:00"
